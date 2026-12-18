@@ -1,5 +1,17 @@
 # Release Notes
 
+### 4.0.1 (Build 2)
+
+**🎉 Released:**
+- 18th December 2026
+
+**🔨 Improvements:**
+- **Localised Final Cut Pro menus**. SpliceKit now finds menu commands in all supported languages, including the View menu used by the frame rate meter. Thanks to [p0page](https://github.com/p0page) for [PR #4](https://github.com/latenitefilms/SpliceKit/pull/4).
+- **Roles Based Mixer**. Mix audio on role, subrole and master busses without creating compound clips. This optional plug-in is [installed separately](https://github.com/latenitefilms/SpliceKit/tree/4.0.1-build-2/Plugins/RolesBasedMixer) and requires an M-series Mac running macOS 14 or later. Follow-up fixes improve the mixer’s stability, security and thread safety. Thanks to [bcassin](https://github.com/bcassin) / InnerParakeet for [PR #5](https://github.com/latenitefilms/SpliceKit/pull/5).
+- **SpliceKit Patcher**. Developer ID builds now include secure timestamps when signing bundled executables that use the hardened runtime.
+
+---
+
 ### 4.0.0 (Build 1)
 
 **🎉 Released:**
