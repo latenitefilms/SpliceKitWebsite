@@ -1,5 +1,25 @@
 # Release Notes
 
+### 4.1.0 (Build 3)
+
+**🎉 Released:**
+- 20th December 2026
+
+**⚠️ Before You Update:**
+- Move any copy of the 4.0.1 audio ducking example out of `~/Library/Application Support/SpliceKit/lua/auto/` before launching the enhanced editor. It can run at startup and silence an entire clip. Updates preserve your existing scripts. Use the patcher’s **Migration Guide…** to [switch to the versioned example and helper together](https://github.com/latenitefilms/SpliceKit/blob/4.1.0-build-3/README.md#updating-lua-examples).
+
+**🔨 Improvements:**
+- **Installation and recovery**. New installations and rebuilds require internet access and [Apple’s Command Line Tools or Xcode](https://github.com/latenitefilms/SpliceKit/blob/4.1.0-build-3/README.md#apple-command-line-tools) to build a verified setup helper, with guided installer prompts and recovery instructions. Update, Repair and Restore work without a compiler. Keep any recovery folder shown after an interrupted replacement; Uninstall moves only the selected enhanced editor to the Trash. See [Setup and recovery](https://github.com/latenitefilms/SpliceKit/blob/4.1.0-build-3/README.md#updating-or-removing-splicekit).
+- **Roles Based Mixer 1.1**. Turning the mixer off now saves and hides verified mixes as projects open, and turning it on restores them; a pending restore keeps its saved mute and shows **M!** on the strip. Convert to Native Mix works on a confirmed duplicate, places subroles inside the compound and roles outside, and stops before any compound edit if it cannot read a connected clip or a subrole’s parent role. This [optional plug-in](https://github.com/latenitefilms/SpliceKit/tree/4.1.0-build-3/Plugins/RolesBasedMixer) installs separately on Macs with Apple silicon; keep the original project, review the conversion report and listen to exports. Thanks to [Brian Cassin (bcassin)](https://github.com/bcassin) of InnerParakeet for [PR #6](https://github.com/latenitefilms/SpliceKit/pull/6).
+- **Audio automation**. Both MCP servers can write a linear volume keyframe at the playhead and verify the stored key and curve, stopping on an unconfirmed write instead of falling back to a constant volume. The standalone mixer requires a compatible bridge and disables stale controls after a lost connection.
+- **Transcripts**. Format 4 transcripts remain readable. [Transcribe the current timeline again](https://github.com/latenitefilms/SpliceKit/blob/4.1.0-build-3/README.md#text-based-editor) before deleting or moving words or removing pauses; untranscribed speech stays protected through later edits.
+- **Editing safeguards**. Preview Command Palette requests with Tab and confirm with Return. Timeline ranges are marked like Final Cut Pro In/Out and verified on read-back, preserving snapping and empty-selection state. Batches and deferred edits stay bound to the project and selection they were submitted for and report progress for each action. SpliceKit leaves insufficient-media transition prompts to you. Transcript and scene edits require precise change timestamps on local APFS for the original media. See [Before applying an edit](https://github.com/latenitefilms/SpliceKit/blob/4.1.0-build-3/README.md#before-applying-an-edit).
+- **Interchange**. FCPXML and OpenTimelineIO imports distinguish acceptance from confirmed import. Exports create a new file by default; replacing an existing file requires explicit permission, and the [replaced file is kept](https://github.com/latenitefilms/SpliceKit/blob/4.1.0-build-3/README.md#recovering-a-replaced-export) in a hidden folder beside the output.
+- **Preferences**. Setup and startup leave Final Cut Pro’s Cloud Content preferences unchanged.
+- **SpliceKit Patcher 4.1.0 (Build 3)**. The patcher and developer commands coordinate changes across editions and verify each replacement before retiring the previous files. See [Developer deployment and recovery](https://github.com/latenitefilms/SpliceKit/blob/4.1.0-build-3/README.md#developer-deployment-and-recovery) and the full [changelog](https://github.com/latenitefilms/SpliceKit/blob/4.1.0-build-3/CHANGELOG.md).
+
+---
+
 ### 4.0.1 (Build 2)
 
 **🎉 Released:**
