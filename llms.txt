@@ -3,7 +3,7 @@
 > Final Cut Pro, unlocked.
 
 - [SpliceKit](https://splicekit.fcp.cafe/readme.md): SpliceKit
-- [Download](https://splicekit.fcp.cafe/download.md): SpliceKit v4 now requires at least ONE paid LateNite application installed from the Mac App Store. However, SpliceKit remains open source - and you can build it yourself.
+- [Download](https://splicekit.fcp.cafe/download.md): SpliceKit v4 now requires at least ONE paid LateNite application installed from the Mac App Store. The cheapest options are ScriptStar, Fast Collections, Gyroflow Toolbox, LUT Robot, News Import, Recall Toolbox and Transfer Toolbox - all USD$9.99.
 - [System Requirements](https://splicekit.fcp.cafe/system-requirements.md): SpliceKit works with Final Cut Pro v12 (lifetime/perpetual) and Final Cut Pro Creator Studio v12 (subscription) or later.
 - [Installation](https://splicekit.fcp.cafe/installation.md): Make sure you have Final Cut Pro v12 (lifetime/perpetual) and/or Final Cut Pro Creator Studio v12 (subscription) or later installed.
 - [Support](https://splicekit.fcp.cafe/support.md): The best place to get support is the FCP Cafe Discord.
