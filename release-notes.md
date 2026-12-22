@@ -1,5 +1,27 @@
 # Release Notes
 
+### 4.2.0 (Build 4)
+
+**🎉 Released**
+- 23rd December 2026
+
+**🎚️ Roles Based Mixer**
+
+- **Built in on Apple silicon.** Mix roles, subroles and the master bus directly in your timeline. Choose **Splices → Roles Based Mixer → Show Role Mixes**, then press **Command-8** to open the mixer beside the viewer. You’ll find the illustrated manual under **Roles Based Mixer Help**, even when you’re offline.
+- **Upgrading from the plug-in?** SpliceKit keeps your saved mixes and your on/off setting, and skips the older plug-in. The mixer is on by default for new users. While it’s enabled, **Command-8** opens the mixer in place of Final Cut Pro’s Audio Enhancements.
+- **Hardware faders through [CommandPost 3](https://commandpost.fcp.cafe/).** Control eight strips at a time, switch banks, adjust levels and pan, solo or mute roles, and start or stop playback. Arm a strip to record automation in the current project. Hardware control is off by default. Open **CommandPost Setup Help** in the mixer menu for [setup and control mappings](https://github.com/latenitefilms/SpliceKit/tree/4.2.0-build-4/Sources/RolesBasedMixer#hardware-faders).
+
+**🐞 Bug Fixes**
+
+- Projects with gaps or custom audio roles can play again. **Show Role Mixes** preserves the project’s duration. Hiding mixes and bypassing effects now respect saved settings.
+- **Duplicate**, **Snapshot** and **Convert to Native Mix** now follow the correct project copy and carry over its mixes.
+
+Thanks to [Brian Cassin](https://github.com/bcassin) of InnerParakeet for [PR #7](https://github.com/latenitefilms/SpliceKit/pull/7). We adapted hardware control from [Roles Based Mixer 1.2.2](https://github.com/InnerParakeet/roles-based-mixer/tree/v1.2.2) and tested it with simulated controls and CommandPost 3.2.3’s DAW Bridge code. Physical hardware remains unverified.
+
+[Download SpliceKit v4.2.0 (Build 4)](https://github.com/latenitefilms/SpliceKit/releases/tag/4.2.0-build-4) · [Installation guide](https://github.com/latenitefilms/SpliceKit/blob/4.2.0-build-4/README.md#install-splicekit)
+
+---
+
 ### 4.1.0 (Build 3)
 
 **🎉 Released:**
