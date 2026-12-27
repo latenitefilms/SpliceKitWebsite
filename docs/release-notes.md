@@ -1,5 +1,28 @@
 # Release Notes
 
+### 4.2.1 (Build 5)
+
+**🎉 Released**
+- 27th December 2026
+
+**🎚️ Roles Based Mixer**
+
+- **Playback mute and undo fixes.** The mixer refreshes playback when it detects a mute change, including after switching projects or showing hidden mixes. Undoing or redoing a mixer change keeps playback running.
+- **Convert to Native Mix.** Rechecks differences while Final Cut Pro finishes updating the copy, accounts for renumbered title styles, keyword capitalization changes, and reordered Audio Unit parameters with unique IDs, and verifies title and note text, clip placement and timing, connected storyline ordering, and whether a new compound clip moved, changed size, or faded. Listen to the copy before sharing it.
+- **Faders and [CommandPost 3](https://commandpost.fcp.cafe/).** Quiet levels are checked more precisely, switching projects clears queued strip controls, fader touches and releases take priority when the queue fills, and the display can show **Mute?** for an unconfirmed mute.
+
+**🐞 Bug Fixes**
+
+- **Lua and the control server.** The Lua panel recognizes bare expressions and incomplete multiline input and runs syntax checks and resets off the main thread. Nested Lua requests and failing result formatters return errors safely, invalid UTF-8 is handled cleanly, existing folder watches are preserved if a replacement fails to start, and each plug-in’s ID is cleared after loading. The local control server closes a connection if its first request is malformed.
+- **Audio automation and timeline imports.** The bridge rechecks clip and audio-channel ownership after writing a volume keyframe and reports when recovery cannot be confirmed. Both MCP servers match the native silence and low-level tolerances. OTIO imports keep each title’s text and styles separate, and lost or timed-out FCPXML imports are flagged as uncertain so you can inspect the project before retrying.
+- **SpliceKit Patcher 4.2.1 (Build 5).** Adds the local network usage description and Bonjour service for Vision Pro preview while preserving existing entries. Bridge builds treat compiler warnings as errors by default and check all linked architectures for unresolved `SpliceKit`, `SKEdit`, and `SKBatchSummary` helpers.
+
+Thanks to [Brian Cassin](https://github.com/bcassin) of InnerParakeet for [PR #8](https://github.com/latenitefilms/SpliceKit/pull/8). Physical hardware faders remain unverified.
+
+[Download SpliceKit v4.2.1 (Build 5)](https://github.com/latenitefilms/SpliceKit/releases/tag/4.2.1-build-5) · [Installation guide](https://github.com/latenitefilms/SpliceKit/blob/4.2.1-build-5/README.md#install-splicekit)
+
+---
+
 ### 4.2.0 (Build 4)
 
 **🎉 Released**
