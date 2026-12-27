@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark">
-    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.851296045937">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.851690211208">
 
     <!-- See retype.com -->
     <meta name="generator" content="Retype 4.6.0">
@@ -38,11 +38,11 @@
     <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
 
     <link id="retype-favicon" rel="icon" href="../static/favicon.ico" />
-    <link href="../resources/css/retype.css?v=4.6.0.851296045937" rel="stylesheet">
+    <link href="../resources/css/retype.css?v=4.6.0.851690211208" rel="stylesheet">
 
-    <script data-cfasync="false" src="../resources/js/config.js?v=4.6.0.851296045937" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="../resources/js/config.js?v=4.6.0.851690211208" data-turbo-eval="false" defer></script>
     <script data-cfasync="false" src="../resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
-    <script id="lunr-js" data-cfasync="false" src="../resources/js/lunr.js?v=4.6.0.851296045937" data-turbo-eval="false" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="../resources/js/lunr.js?v=4.6.0.851690211208" data-turbo-eval="false" defer></script>
 </head>
 <body>
     <div id="retype-app" class="relative text-base antialiased text-base-text bg-base-bg font-body">
@@ -233,6 +233,26 @@
 
                 <!-- Page content  -->
 <h1 id="release-notes">Release Notes</h1>
+<h3 id="421-build-5">4.2.1 (Build 5)</h3>
+<p><strong><span class="docs-emoji">&#x1F389;</span> Released</strong></p>
+<ul>
+<li>27th December 2026</li>
+</ul>
+<p><strong><span class="docs-emoji">&#x1F39A;&#xFE0F;</span> Roles Based Mixer</strong></p>
+<ul>
+<li><strong>Playback mute and undo fixes.</strong> The mixer refreshes playback when it detects a mute change, including after switching projects or showing hidden mixes. Undoing or redoing a mixer change keeps playback running.</li>
+<li><strong>Convert to Native Mix.</strong> Rechecks differences while Final Cut Pro finishes updating the copy, accounts for renumbered title styles, keyword capitalization changes, and reordered Audio Unit parameters with unique IDs, and verifies title and note text, clip placement and timing, connected storyline ordering, and whether a new compound clip moved, changed size, or faded. Listen to the copy before sharing it.</li>
+<li><strong>Faders and <a href="https://commandpost.fcp.cafe/" class="outbound" target="_blank"><span>CommandPost 3</span><svg xmlns="http://www.w3.org/2000/svg" class="retype-outbound-trigger docs-icon ml-1" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><g fill="currentColor"><path d="M15.5 2.25a.75.75 0 0 1 .75-.75h5.5a.75.75 0 0 1 .75.75v5.5a.75.75 0 0 1-1.5 0V4.06l-6.22 6.22a.75.75 0 1 1-1.06-1.06L19.94 3h-3.69a.75.75 0 0 1-.75-.75Z"/><path d="M2.5 4.25c0-.966.784-1.75 1.75-1.75h8.5a.75.75 0 0 1 0 1.5h-8.5a.25.25 0 0 0-.25.25v15.5c0 .138.112.25.25.25h15.5a.25.25 0 0 0 .25-.25v-8.5a.75.75 0 0 1 1.5 0v8.5a1.75 1.75 0 0 1-1.75 1.75H4.25a1.75 1.75 0 0 1-1.75-1.75V4.25Z"/></g></svg></a>.</strong> Quiet levels are checked more precisely, switching projects clears queued strip controls, fader touches and releases take priority when the queue fills, and the display can show <strong>Mute?</strong> for an unconfirmed mute.</li>
+</ul>
+<p><strong><span class="docs-emoji">&#x1F41E;</span> Bug Fixes</strong></p>
+<ul>
+<li><strong>Lua and the control server.</strong> The Lua panel recognizes bare expressions and incomplete multiline input and runs syntax checks and resets off the main thread. Nested Lua requests and failing result formatters return errors safely, invalid UTF-8 is handled cleanly, existing folder watches are preserved if a replacement fails to start, and each plug-in’s ID is cleared after loading. The local control server closes a connection if its first request is malformed.</li>
+<li><strong>Audio automation and timeline imports.</strong> The bridge rechecks clip and audio-channel ownership after writing a volume keyframe and reports when recovery cannot be confirmed. Both MCP servers match the native silence and low-level tolerances. OTIO imports keep each title’s text and styles separate, and lost or timed-out FCPXML imports are flagged as uncertain so you can inspect the project before retrying.</li>
+<li><strong>SpliceKit Patcher 4.2.1 (Build 5).</strong> Adds the local network usage description and Bonjour service for Vision Pro preview while preserving existing entries. Bridge builds treat compiler warnings as errors by default and check all linked architectures for unresolved <code translate="no" v-pre>SpliceKit</code>, <code translate="no" v-pre>SKEdit</code>, and <code translate="no" v-pre>SKBatchSummary</code> helpers.</li>
+</ul>
+<p>Thanks to <a href="https://github.com/bcassin" class="outbound" target="_blank"><span>Brian Cassin</span><svg xmlns="http://www.w3.org/2000/svg" class="retype-outbound-trigger docs-icon ml-1" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><g fill="currentColor"><path d="M15.5 2.25a.75.75 0 0 1 .75-.75h5.5a.75.75 0 0 1 .75.75v5.5a.75.75 0 0 1-1.5 0V4.06l-6.22 6.22a.75.75 0 1 1-1.06-1.06L19.94 3h-3.69a.75.75 0 0 1-.75-.75Z"/><path d="M2.5 4.25c0-.966.784-1.75 1.75-1.75h8.5a.75.75 0 0 1 0 1.5h-8.5a.25.25 0 0 0-.25.25v15.5c0 .138.112.25.25.25h15.5a.25.25 0 0 0 .25-.25v-8.5a.75.75 0 0 1 1.5 0v8.5a1.75 1.75 0 0 1-1.75 1.75H4.25a1.75 1.75 0 0 1-1.75-1.75V4.25Z"/></g></svg></a> of InnerParakeet for <a href="https://github.com/latenitefilms/SpliceKit/pull/8" class="outbound" target="_blank"><span>PR #8</span><svg xmlns="http://www.w3.org/2000/svg" class="retype-outbound-trigger docs-icon ml-1" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><g fill="currentColor"><path d="M15.5 2.25a.75.75 0 0 1 .75-.75h5.5a.75.75 0 0 1 .75.75v5.5a.75.75 0 0 1-1.5 0V4.06l-6.22 6.22a.75.75 0 1 1-1.06-1.06L19.94 3h-3.69a.75.75 0 0 1-.75-.75Z"/><path d="M2.5 4.25c0-.966.784-1.75 1.75-1.75h8.5a.75.75 0 0 1 0 1.5h-8.5a.25.25 0 0 0-.25.25v15.5c0 .138.112.25.25.25h15.5a.25.25 0 0 0 .25-.25v-8.5a.75.75 0 0 1 1.5 0v8.5a1.75 1.75 0 0 1-1.75 1.75H4.25a1.75 1.75 0 0 1-1.75-1.75V4.25Z"/></g></svg></a>. Physical hardware faders remain unverified.</p>
+<p><a href="https://github.com/latenitefilms/SpliceKit/releases/tag/4.2.1-build-5" class="outbound" target="_blank"><span>Download SpliceKit v4.2.1 (Build 5)</span><svg xmlns="http://www.w3.org/2000/svg" class="retype-outbound-trigger docs-icon ml-1" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><g fill="currentColor"><path d="M15.5 2.25a.75.75 0 0 1 .75-.75h5.5a.75.75 0 0 1 .75.75v5.5a.75.75 0 0 1-1.5 0V4.06l-6.22 6.22a.75.75 0 1 1-1.06-1.06L19.94 3h-3.69a.75.75 0 0 1-.75-.75Z"/><path d="M2.5 4.25c0-.966.784-1.75 1.75-1.75h8.5a.75.75 0 0 1 0 1.5h-8.5a.25.25 0 0 0-.25.25v15.5c0 .138.112.25.25.25h15.5a.25.25 0 0 0 .25-.25v-8.5a.75.75 0 0 1 1.5 0v8.5a1.75 1.75 0 0 1-1.75 1.75H4.25a1.75 1.75 0 0 1-1.75-1.75V4.25Z"/></g></svg></a> · <a href="https://github.com/latenitefilms/SpliceKit/blob/4.2.1-build-5/README.md#install-splicekit" class="outbound" target="_blank"><span>Installation guide</span><svg xmlns="http://www.w3.org/2000/svg" class="retype-outbound-trigger docs-icon ml-1" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><g fill="currentColor"><path d="M15.5 2.25a.75.75 0 0 1 .75-.75h5.5a.75.75 0 0 1 .75.75v5.5a.75.75 0 0 1-1.5 0V4.06l-6.22 6.22a.75.75 0 1 1-1.06-1.06L19.94 3h-3.69a.75.75 0 0 1-.75-.75Z"/><path d="M2.5 4.25c0-.966.784-1.75 1.75-1.75h8.5a.75.75 0 0 1 0 1.5h-8.5a.25.25 0 0 0-.25.25v15.5c0 .138.112.25.25.25h15.5a.25.25 0 0 0 .25-.25v-8.5a.75.75 0 0 1 1.5 0v8.5a1.75 1.75 0 0 1-1.75 1.75H4.25a1.75 1.75 0 0 1-1.75-1.75V4.25Z"/></g></svg></a></p>
+<hr>
 <h3 id="420-build-4">4.2.0 (Build 4)</h3>
 <p><strong><span class="docs-emoji">&#x1F389;</span> Released</strong></p>
 <ul>
